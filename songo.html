@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JEU TRADITIONNEL SONGO</title>
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="songo.css">
+</head>
+<body>
+
+    <!--entete avec juste un titre-->
+    <header>
+        <h1>JEU TRADITIONNEL <span>SONGO</span></h1>
+    </header>
+
+    <!--partie contenant le jeu même -->
+    <main>
+
+        <!--section des objectifs-->
+        <section id="objectif">
+            <h2><ion-icon name="create-outline"></ion-icon>OBJECTIF DU SONGO</h2>
+            <img src="https://www.bing.com/th/id/OIP.6Htj8BscCXXSp6gCwhflPwAAAA?w=193&h=289&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2" alt="image mba">
+            <p>Le <span>Songo</span> est un jeu traditionnel de stratégie africain et surtout des Ekang du Cameroun.</p>
+            <p><strong>L'objectif est de capturer plus de pions que son adversaire</strong> en anticipant ses mouvements et en côntrolant le plateau (Mba)</p>
+        </section>
+
+        <!--section du plateau-->
+        <section id="plateau">
+            <h2><ion-icon name="people-outline"></ion-icon> LE PLATEAU DU SONGO "MBA"</h2>
+            <div id="nord"></div>
+            <div id="sud"></div>
+            <p id="message"></p>
+        </section>
+
+        <section id="principes">
+            <h2><ion-icon name="receipt-outline"></ion-icon>PRINCIPES DU JEU</h2>
+            <ul>
+                <li><ion-icon name="person-outline"></ion-icon>Chaque joueur possède 7 cases.</li>
+                <li><ion-icon name="bowling-ball-outline"></ion-icon>Chaque case contient 5 pions au départ.</li>
+                <li><ion-icon name="repeat-outline"></ion-icon>A son tour, un joueur déplace un à un les pions d'une case à une autre case en allant de la gauche vers la droite depuis son côté et formant ainsi un cercle jusqu'à la case de départ.</li>
+                <li><ion-icon name="ribbon-outline"></ion-icon>Le joueur ayant capturé au moins 40 pions gagne la partie.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p><ion-icon name="sparkles-outline"></ion-icon>Amusez-vous bien !</p>
+    </footer>
+
+    <script src="songo.js"></script>
+</body>
+</html>
